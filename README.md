@@ -14,9 +14,9 @@ Trabalho com dados no dia a dia usando **SQL, BigQuery (GCP), Python e Power BI*
 
 Modelo que estima a probabilidade de falha de máquinas a partir de leituras de sensores, para priorizar inspeções antes de uma parada não planejada.
 
-- **Resultado:** detecta **85% das falhas** enviando só **4% das máquinas** para inspeção (PR-AUC 0,885 no teste).
-- **Maior ganho:** atributos com significado físico (potência, diferença de temperatura, desgaste × torque) elevaram a PR-AUC de 0,76 para 0,86.
-- **Decisões de negócio:** limiar escolhido pelo custo de falhas perdidas × inspeções, não pelo 0,5 padrão.
+- **Resultado:** detecta **87% das falhas** enviando só **4% das máquinas** para inspeção (PR-AUC 0,894 no teste).
+- **Maior ganho:** atributos com significado físico (potência, diferença de temperatura, desgaste × torque) elevaram a PR-AUC de 0,78 para 0,86.
+- **Decisões de negócio:** probabilidades calibradas e limiar escolhido pelo custo de falhas perdidas × inspeções, não pelo 0,5 padrão.
 - **App interativo:** Streamlit com explicação SHAP de cada previsão, em português e inglês.
 - **Stack:** Python · scikit-learn · XGBoost · pandas · Streamlit
 
@@ -72,9 +72,9 @@ Análise multivariada (PCA, clusterização, análise fatorial), métodos ensemb
 I work with data daily using **SQL, BigQuery (GCP), Python and Power BI**, and I'm deepening my skills in **machine learning** and **data engineering**. I enjoy projects that start from a business problem and end in a better decision.
 
 **Featured project: [Predictive maintenance with sensor data](https://github.com/guilherme-dalbem/manutencao-preditiva-ai4i)**
-- Catches **85% of machine failures** while flagging only **4% of machines** for inspection (test PR-AUC 0.885).
-- Physics-based features raised PR-AUC from 0.76 to 0.86.
-- Decision threshold chosen by business cost, not the default 0.5.
+- Catches **87% of machine failures** while flagging only **4% of machines** for inspection (test PR-AUC 0.894).
+- Physics-based features raised PR-AUC from 0.78 to 0.86.
+- Calibrated probabilities and a decision threshold chosen by business cost, not the default 0.5.
 - **[Try the interactive app](https://manutencao-preditiva-guilherme-dalbem.streamlit.app/)** (Streamlit, with a SHAP explanation of each prediction).
 
 **Education:** Postgraduate in Data Science, Data Science Academy (in progress, expected Apr 2027) · B.Eng. Environmental and Sanitary Engineering, CEFET-MG
